@@ -9,3 +9,5 @@ Pillow
 jupyter
 notebook
 tqdm
+streamlit
+plotly
